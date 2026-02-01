@@ -1,0 +1,5 @@
+{
+  "name": "SheetMind Dashboard",
+  "description": "An intelligent dashboard that connects to your spreadsheet data (CSV), allows selecting specific ranges and sheets, and uses Gemini to generate automated insights and visualizations.",
+  "requestFramePermissions": []
+}
